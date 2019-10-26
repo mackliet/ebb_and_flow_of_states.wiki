@@ -149,4 +149,4 @@ show where people are moving to and from and how the movement relates to economi
     * Chord Diagram
     * Heat map (Joint task)
     * Testing
-Welcome to the gun_data_visualization wiki!
+
