@@ -102,7 +102,7 @@ well as an overview of how the majority of immigration is happening via the dire
 of the data. This does not give a good snapshot of overall immigration like the heat map nor does it show relationships 
 with economic data very well.
 
-![prototype 2(https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/img/proto2.png)
+![prototype 2](https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/img/proto2.png)
 
 #### Prototype Sketch 3
 
