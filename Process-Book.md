@@ -71,18 +71,14 @@ geospatial information, and would otherwise be redundant.  Additionally, encodin
 As a result, the decision would be to leave Puerto Rico and DC out of the overall goal unless there was time at the end 
 of the project to display them better.
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.gif" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First All 3.png" /></div>
+
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_play.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/pop_encoding.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/slider.png" /></div>
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_2.png" /></div>
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_1.png" /></div>
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_2.png" /></div>
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/region_selection.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/slider.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Toggle.png" /></div>
-
+v
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
 draw them apart.  They needed to be together.  But how to encode all three?  Placing them on top of eachother would 
@@ -91,17 +87,27 @@ the end of the inflow metric, which combined would show the net.  This seems to 
 bleeds into the negative, a new red rectangle would show up that goes into the negative.  While initially difficult to intepret,
 the positive attribution from one metric to the next feels like a win. 
 
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Toggle.png" /></div>
+
 Adding the economic data was next, and choosing a way to encode it and interact with the heat map and table was an important step. 
 Some of the interactions wouldn't come until later, since the views themselves needed finished first. Once the economic data was
 available and we could switch through the different metrics, it became clear some derived metrics would be just as important 
 in this case as in the heat map, so those were added.  With the table, heat map and scatterplot all in place, picking the important
 interactions was the last piece. 
 
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First All 3.png" /></div>
+
 Beeing able to see where the selected states were in the scatterplot and heat map was important.  Also, the heat map could 
 potentially encode more data than was initially planned. After adding some derived metrics to the table that enables the users to see
 the metrics all next to eachother as they shift from year to year, allowing the user to select which data point to encode in the heat 
 map was next.  This allows the visualization of GDP data, flow data, and migration data alongside eachother with regional 
 relationships intact. 
+
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/pop_encoding.png" /></div>
+
+##### Final Implementation Example
+
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.gif" /></div>
 
 ### Implementation
 Describe the intent and functionality of the interactive visualizations you implemented. Provide clear and well-referenced images showing the key design and interaction elements.
