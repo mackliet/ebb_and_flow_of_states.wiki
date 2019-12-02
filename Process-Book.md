@@ -73,9 +73,7 @@ of the project to display them better.
 
 
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_play.gif" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/slider.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/region_selection.png" /></div>
-v
+
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
 draw them apart.  They needed to be together.  
@@ -134,9 +132,6 @@ involved that year.  Factors may include the shale oil boom in North Dakota, the
 natural disasters, or the near constant migration out of Alaska to the continental US. 
 
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.gif" /></div>
-
-### Implementation
-Describe the intent and functionality of the interactive visualizations you implemented. Provide clear and well-referenced images showing the key design and interaction elements.
 
 ### Evaluation
 The current release is a fairly well working model that allows quick interaction between different data metrics and their 
