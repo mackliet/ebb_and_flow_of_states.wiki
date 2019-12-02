@@ -70,7 +70,19 @@ states and toggle outflow/inflow metrics, it quickly became evident that the cho
 geospatial information, and would otherwise be redundant.  Additionally, encoding puerto rico and DC would be expensive. 
 As a result, the decision would be to leave Puerto Rico and DC out of the overall goal unless there was time at the end 
 of the project to display them better.
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process%20Book%20Table%201.png" /></div>
+
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.gif" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First All 3.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_play.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/pop_encoding.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_2.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_1.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_2.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/region_selection.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/slider.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Toggle.png" /></div>
+
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
 draw them apart.  They needed to be together.  But how to encode all three?  Placing them on top of eachother would 
