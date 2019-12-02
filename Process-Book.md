@@ -109,7 +109,7 @@ available and we could switch through the different metrics, it became clear som
 in this case as in the heat map, so those were added.  With the table, heat map and scatterplot all in place, picking the important
 interactions was the last piece. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First All 3.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_All_3.png" /></div>
 
 Beeing able to see where the selected states were in the scatterplot and heat map was important.  Also, the heat map could 
 potentially encode more data than was initially planned. After adding some derived metrics to the table that enables the users to see
@@ -120,6 +120,18 @@ relationships intact.
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/pop_encoding.png" /></div>
 
 ##### Final Implementation Example
+
+The final pieces were the hardest and required the most work.  The regional selection was placed in a drop down hover state
+to remove it when it wasn't needed.  This allowed to user to focus on what was important when needed.  What's missing here
+is the ability to filter the table by this criteria, which would be a huge gain, allowing a little more focus when needed. 
+The table axis was added, as well as the ability to sort the table.  The biggest piece that seems to bring the whole piece
+together is being able to select the metric the heat map will display. By clicking on the table header, you not only sort 
+the table, but change the encoding on the map to match the metric selected.  So not only can the user see the migration data
+metrics as they evolved over time in a geospatial context, but flow data as a percent of stat population is available, as
+well as population growth with respect to previous years. Finally, the table will update the order based on what
+was selected so the user can observe how often states will bounce around in the rankings depending on what factors are
+involved that year.  Factors may include the shale oil boom in North Dakota, the migration of recently retired households,
+natural disasters, or the near constant migration out of Alaska to the continental US. 
 
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.gif" /></div>
 
