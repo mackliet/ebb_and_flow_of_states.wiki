@@ -1,0 +1,124 @@
+# The Ebb and Flow of US States
+### Overview and Motivation
+Each year, roughly 40 million Americans move once. In 2016, Utah saw the most population growth, much 
+of which was from out of state residents flocking to the state for reasons generally obscured from analysts. 
+Beneath the often cited economic indicators, such as gross product and consumer spending, are the shifting
+tectonics of population migrations patterns.  A great deal of domestic discourse resides on conversations
+dominated by these migration patters, their fundamental movers, and talk of decisive policy action to 
+enable drivers of industrial growth and innovation. 
+
+The overarching idea of this visualization is to provide viewers with a wide lens view of these migration
+patterns that are often talked about only in glimpses in the public square.  If the user can see where people
+are going to and coming from, and potentially see these patterns linked with economic data showing the various
+driving forces, then this could enable consumers of the dataset to have a more rounded understanding of the 
+interweaving complexities across the spectrum driving people to unproot their lives and migrate across the 
+globe. 
+
+### US Census Bureau
+The US Census Bureau collects an enormous volume of data from across the United States. The census bureau website 
+provides this data to anyone with web access at no cost, and even provides some clunky and difficult to use interfaces
+for exploring the available data sets. The objective of this project was to explore this data set and practice the 
+visualization techniques learned un the Data Visualization course at the University of Utah.  While exploring the 
+general migration dataset, the goal will be to provide some insight into some questions about migration patterns 
+
+
+### Questions
+Initially we targeted some basic questions that we knew a State-level migration level flow visualization, coupled with 
+economic data, that spans more than a decade would answer.  The questions are as follows:
+* Which states have the fastest growing populations?
+* For each state, where are people most likely to move to?
+* For each state, where are people most likely to move from?
+* Which states experience the largest influx of migrants?
+* Which states experience the largest exodus of migrants?
+* How do these patterns change over time?
+
+As a stretch, we hoped the project may shine some light on the following questions:
+* What factors in a state are the most likely to increase emmigration/immigration?
+* Are there multiple factors and causes for different regions?
+
+When first drawing up the canvas and analyzing the various data points available with D3, the scale of the data points
+in relation to other metrics increasingly became important. California would see a large exodus, for instance, but as a
+proportion of its population, is this really significant?  Or is there possibly a larger _proportion_ of people 
+leaving some of the smaller states?  It was evident that derived metrics would be important in getting a clearer picture
+of the data.  At this point, additions to the data model were made to include population growth, flow as a percentage of
+the states population, and total migration in and out of the state was added.  These metrics help provide better insight 
+into the patterns present, and also drew up more questions.  For the states that were seeing a large exodus but healthy 
+population growth, for example, what was causing that large population growth? Was it international migrations?  Was it 
+large births, or low death rates? These are not questions we would be able scope into the project.   
+
+As the project continued to evolve, it became evident that a aggregate view of the data collected would only provide a bird's eye view
+of the patterns.  The visualization in the final product does answer the first five questions.  Seeing that Florida, 
+Texas, and California see the largest influx of migrants from other states, it became clear that the demographics of 
+migrants would be an important data consideration for understanding motive.  Aggregate job numbers, taxes, and potential income
+each prioritize differently as a driving characteristic for college graduates and retirees. 
+
+Finally, the patterns themselves proved to be perhaps too broad.  Texas and California are large state, with large population
+centers mostly clustered around the urban centers.  Questions about how these urban centers played a role are central 
+to understand any economic or culutral motivations, and would indeed be a great addition to the visualization.  County
+level data would be a great next step, and would provide a cleaner insight into the patterns already observed.  A
+quick toggle on the left side of the heat map from one dataset to the other would certainly be a great way for the 
+user to interact between the two views and compare state and county level data.  
+
+### Data
+TODO 
+
+### Exploratory Analysis & Design Evolution
+In the first phase of development, the data was extracted and transformed from the census bureau website.  During this process,
+it was realized that much of the data is needed was readily available. There were two proposals for visualizing the migration
+patterns: the heat map and the chord diagram.  After building the heat map, and allowing the user to select between different
+states and toggle outflow/inflow metrics, it quickly became evident that the chord diagram would not be able to encode the
+geospatial information, and would otherwise be redundant.  Additionally, encoding puerto rico and DC would be expensive. 
+As a result, the decision would be to leave Puerto Rico and DC out of the overall goal unless there was time at the end 
+of the project to display them better. 
+
+Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
+eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
+draw them apart.  They needed to be together.  But how to encode all three?  Placing them on top of eachother would 
+obscure whatever was layered behind.  They were expirementally placed on top of eachother as rectangles, with the outflow starting from 
+the end of the inflow metric, which combined would show the net.  This seems to show the relationship well, and when the outflow
+bleeds into the negative, a new red rectangle would show up that goes into the negative.  While initially difficult to intepret,
+the positive attribution from one metric to the next feels like a win. 
+
+Adding the economic data was next, and choosing a way to encode it and interact with the heat map and table was an important step. 
+Some of the interactions wouldn't come until later, since the views themselves needed finished first. Once the economic data was
+available and we could switch through the different metrics, it became clear some derived metrics would be just as important 
+in this case as in the heat map, so those were added.  With the table, heat map and scatterplot all in place, picking the important
+interactions was the last piece. 
+
+Beeing able to see where the selected states were in the scatterplot and heat map was important.  Also, the heat map could 
+potentially encode more data than was initially planned. After adding some derived metrics to the table that enables the users to see
+the metrics all next to eachother as they shift from year to year, allowing the user to select which data point to encode in the heat 
+map was next.  This allows the visualization of GDP data, flow data, and migration data alongside eachother with regional 
+relationships intact. 
+
+### Implementation
+Describe the intent and functionality of the interactive visualizations you implemented. Provide clear and well-referenced images showing the key design and interaction elements.
+
+### Evaluation
+The current release is a fairly well working model that allows quick interaction between different data metrics and their 
+temporal evolution across the U.S. There are some sticking points, still.  Highlighting the state selected in the table, 
+or allowing the filter from the scatterplot to filter the table down a bit, would help the user focus on what they want to. 
+Encoding another map, of county level data, down and allowing the user to switch between these, would also create great anlytical 
+potential. And the color fill bug, when selecting a metric with a larger domain, could easily be fixed.  Additionally, adding
+metrics for birth rate, death rate, or international migration might help fill the gap between migration flows and population 
+growth.  
+
+As a product created in typescript for the browser by a two person team with little front-end dev experience, the total functionality is impressive. Some of the best insights that
+were gleaned were the huge migration out of Louisiana after Katrina, but the relative GDP increase during that timespan.  
+This shows that migration factors may often times be inversely correlated, as a natural disaster in a major population zone
+would see that population move to neighboring states for shelter.  That GDP also increased shows that migration and GDP 
+aren't necessarily correlated, as GDP can correlate with an increase in economic inefficiency, i.e. broken windows.
+
+Suprisingly, Utah continues to see major population growth, in part due to migrations from neighboring California, Nevada, Washington,
+and Nevada. This, perhaps coupled with high birth rates, could potentially be part of the reason the state witnessed major GDP 
+growth, when compared to the nation as a whole.  The mountain states, and North Dakota, all share this same feature. 
+
+Should county level data be included, it would be interesting to see if mose of the migration from California / New York 
+are from the major metropolitan areas. Whether the flows from these centers follow the same patterns as the states is yet
+to be seen, though geographical factors seem to be apparent.  Most flows from individual states happen to neighboring states,
+with the exception of Florida, Texas, and Arizona.  How age plays a role in this could give some insight on the nations
+retirement patterns.  
+ 
+###Authors
+* Michael Mackliet [m.mackliet@gmail.com](mailto:m.mackliet@gmail.com)
+* Kevin Reilly [reilly.w.kevin@gmail.com](mailto:reilly.w.kevin@gmail.com)
