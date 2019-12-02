@@ -69,7 +69,11 @@ patterns: the heat map and the chord diagram.  After building the heat map, and 
 states and toggle outflow/inflow metrics, it quickly became evident that the chord diagram would not be able to encode the
 geospatial information, and would otherwise be redundant.  Additionally, encoding puerto rico and DC would be expensive. 
 As a result, the decision would be to leave Puerto Rico and DC out of the overall goal unless there was time at the end 
-of the project to display them better. 
+of the project to display them better.
+ 
+             |  Table Prototype
+:-------------------------:|:-------------------------:
+ asdf|![prototype 1](img/Process Book Table 1.png)
 
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
