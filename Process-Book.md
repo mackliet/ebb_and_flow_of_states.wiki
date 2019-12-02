@@ -71,7 +71,7 @@ geospatial information, and would otherwise be redundant.  Additionally, encodin
 As a result, the decision would be to leave Puerto Rico and DC out of the overall goal unless there was time at the end 
 of the project to display them better.
  
-![table prototype](https://https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process%20Book%20Table%201.png)
+![table prototype](https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process%20Book%20Table%201.png)
 
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
