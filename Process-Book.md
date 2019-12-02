@@ -72,20 +72,34 @@ As a result, the decision would be to leave Puerto Rico and DC out of the overal
 of the project to display them better.
 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_play.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_play.gif" /></div>
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/slider.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_2.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_1.png" /></div>
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_2.png" /></div>
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/region_selection.png" /></div>
 v
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
-draw them apart.  They needed to be together.  But how to encode all three?  Placing them on top of eachother would 
-obscure whatever was layered behind.  They were expirementally placed on top of eachother as rectangles, with the outflow starting from 
-the end of the inflow metric, which combined would show the net.  This seems to show the relationship well, and when the outflow
-bleeds into the negative, a new red rectangle would show up that goes into the negative.  While initially difficult to intepret,
-the positive attribution from one metric to the next feels like a win. 
+draw them apart.  They needed to be together.  
+
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_1.png" /></div>
+
+How to encode all three?  Placing them on top of eachother would  obscure whatever was layered behind. They were expirementally 
+placed on top of eachother as rectangles, with the outflow starting from the end of the inflow metric, which combined 
+would show the net.  This seems to show the relationship well, and when the outflow bleeds into the negative, a new red 
+rectangle would show up that goes into the negative.  While initially difficult to intepret, the positive attribution 
+from one metric to the next feels like a win. 
+
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_2.png" /></div>
+
+Having these metric next to eachother proved valuable, as you could see the total migration in and out metrics right next to eachother and view the 
+relationship the with the net value to see the proportion of people moving in and out.  This is instantly noticeable to the 
+viewer once they recognize the data they are looking at. This was a neat way to show all three in parallel. 
+
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_2.png" /></div>
+
+It seemed useful to be able to switch between the different metrics to visualize all that data at once, however any regional groupings
+would still be difficult to get clued in on.  What we wanted to see if there were clear patterns of growth or migration
+that was visible on the heat map.  We needed some way to toggle between the different migration statistics, and that is 
+where the toggle at the left was born. 
 
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Toggle.png" /></div>
 
