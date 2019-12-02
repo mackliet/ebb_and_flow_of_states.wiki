@@ -100,13 +100,13 @@ As a result, the decision would be to leave Puerto Rico and DC out of the overal
 of the project to display them better.
 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_play.gif" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/First_play.gif" /></div>
 
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
 draw them apart.  They needed to be together.  
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_1.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/Process_Book_Table_1.png" /></div>
 
 How to encode all three?  Placing them on top of eachother would  obscure whatever was layered behind. They were expirementally 
 placed on top of eachother as rectangles, with the outflow starting from the end of the inflow metric, which combined 
@@ -114,20 +114,20 @@ would show the net.  This seems to show the relationship well, and when the outf
 rectangle would show up that goes into the negative.  While initially difficult to intepret, the positive attribution 
 from one metric to the next feels like a win. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_Table_2.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/Process_Book_Table_2.png" /></div>
 
 Having these metric next to eachother proved valuable, as you could see the total migration in and out metrics right next to eachother and view the 
 relationship the with the net value to see the proportion of people moving in and out.  This is instantly noticeable to the 
 viewer once they recognize the data they are looking at. This was a neat way to show all three in parallel. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Process_Book_2.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/Process_Book_2.png" /></div>
 
 It seemed useful to be able to switch between the different metrics to visualize all that data at once, however any regional groupings
 would still be difficult to get clued in on.  What we wanted to see if there were clear patterns of growth or migration
 that was visible on the heat map.  We needed some way to toggle between the different migration statistics, and that is 
 where the toggle at the left was born. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Toggle.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/Toggle.png" /></div>
 
 Adding the economic data was next, and choosing a way to encode it and interact with the heat map and table was an important step. 
 Some of the interactions wouldn't come until later, since the views themselves needed finished first. Once the economic data was
@@ -135,7 +135,7 @@ available and we could switch through the different metrics, it became clear som
 in this case as in the heat map, so those were added.  With the table, heat map and scatterplot all in place, picking the important
 interactions was the last piece. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/First_All_3.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/First_All_3.png" /></div>
 
 Beeing able to see where the selected states were in the scatterplot and heat map was important.  Also, the heat map could 
 potentially encode more data than was initially planned. After adding some derived metrics to the table that enables the users to see
@@ -143,7 +143,7 @@ the metrics all next to eachother as they shift from year to year, allowing the 
 map was next.  This allows the visualization of GDP data, flow data, and migration data alongside eachother with regional 
 relationships intact. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/pop_encoding.png" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/pop_encoding.png" /></div>
 
 The play button was a helpful piece and allowed the temporal evolution of the visualization to provide key insights into some of the data.  First, we
 were able to find a bug in the way the data was extracted from the dataset.  At some point in the extraction, one of the column patterns didn't fit the 
@@ -170,7 +170,7 @@ was selected so the user can observe how often states will bounce around in the 
 involved that year.  Factors may include the shale oil boom in North Dakota, the migration of recently retired households,
 natural disasters, or the near constant migration out of Alaska to the continental US. 
 
-<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/Final.gif" /></div>
+<div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/ebb_and_flow_of_states/master/process_book/Final.gif" /></div>
 
 ### Evaluation
 The current release is a fairly well working model that allows quick interaction between different data metrics and their 
