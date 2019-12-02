@@ -73,7 +73,7 @@ of the project to display them better.
  
              |  Table Prototype
 :-------------------------:|:-------------------------:
- asdf|![prototype 1](img/Process Book Table 1.png)
+ asdf|![prototype 1](https://github.com/mackliet/gun_data_visualization.wiki.git/master/img/Process Book Table 1.png)
 
 Different techniques were attempted at trying to display the different migration statitics in a visual format alongside 
 eachother.  Since the total flow was related to total inflow and outflow, placing them in different columns seemed to 
