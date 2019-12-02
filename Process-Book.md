@@ -60,7 +60,35 @@ quick toggle on the left side of the heat map from one dataset to the other woul
 user to interact between the two views and compare state and county level data.  
 
 ### Data
-TODO 
+
+The datasets that we will be using are maintained by the US government.  The US government census bureau 
+keeps well curated data for various various purposes across the federal agencies and is regarded as accurate.
+State to State migration pattern data can be found [here](https://www.census.gov/data/tables/time-series/demo/geographic-mobility/state-to-state-migration.html)
+
+The US Buereau of Economic Development can be found [here](https://www.bea.gov/data/by-place-states-territories)
+
+This page contains data for different economic indicators for each state every year. The data is separated into 
+segregated spreadsheets for each indicator and year.  The indicators include GDP, copnsumer spending, personal income, 
+cost of living, etc. 
+
+### Data Processing 
+
+The data is structured, so cleanup wasn't too difficult, but the format needed to be adjusted. Currently all 
+tables are saved as Excel spreadsheets and the formats were modified. The interstate migration data tables 
+have recurring headers to aid the reader as they scroll through the document which will need to be removed. All tables 
+have titles and footnotes that will need to be removed as well. Data extraction and cleanup was done in Python as 
+follows:
+* Download the spreadsheets for all the years in an automated way using the python requests module
+* Convert each spreadsheet to a CSV file
+* Clean up each spreadsheet into a standard CSV format with headers and values
+* Convert the CSV to JSON for consumption by the project
+
+While cleaning the data, a few derived quantities will also be calculated.  Among them are:
+* For each state, the likelihood of moving to every other state for each year
+* For each state, the likelihood of an immigrant being from every other state
+* Overall likelihood of a foreign resident moving to a state (broken down by nations or regions)
+* Overall likelihood of a foreign resident moving out of each state
+* R correlation for net immigration rate and different economic indicators (broad brush)
 
 ### Exploratory Analysis & Design Evolution
 In the first phase of development, the data was extracted and transformed from the census bureau website.  During this process,
@@ -116,6 +144,17 @@ map was next.  This allows the visualization of GDP data, flow data, and migrati
 relationships intact. 
 
 <div style="align:center"><img src="https://raw.githubusercontent.com/mackliet/gun_data_visualization/master/process_book/pop_encoding.png" /></div>
+
+The play button was a helpful piece and allowed the temporal evolution of the visualization to provide key insights into some of the data.  First, we
+were able to find a bug in the way the data was extracted from the dataset.  At some point in the extraction, one of the column patterns didn't fit the 
+rest and the population data was off by one column, showing a clear shift around year 2011.  This was easily corrected and no other
+data issues have since been discovered. 
+
+After that was fixed, the user could see a clear shift in income and taxes in aggregate in 2009, but no clear shift in migration patterns were shown. 
+So while the recession did have a clear impact on incomes, people didn't seem to move anymore or less than they usually did.  Even the total migration metrics
+didn't show a large shift of any kind.  This may indicate that factors other than primarily economic are at play, which is a keen insight. Whether it's 
+mostly life events such as graduation or retirement is yet to be seen, but a large macro economic event didn't seem to be as big of a hit as say a smaller one 
+like Hurricane Katrina was. This does show that the animation is effective, but this could also likely be seen with a simple scatterplot over time as well. 
 
 ##### Final Implementation Example
 
